@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+    <!--
+    Error 1 (Line 8):
+    Incorrect banner position.
+    Change position: static to position: relative.
+
+    Error 2 (Line 12):
+    The banner background is not transparent.
+    Change rgb(0, 0, 0) to rgba(0, 0, 0, 0.5).
+
+    Error 3 (Line 39):
+    Incorrect class name for the slideshow.
+    Change "slides" to "slide".
+
+    Error 4 (Line 45):
+    Incorrect array index because arrays start at 0.
+    Change slides[slideIndex] to slides[slideIndex - 1].
+
+    Error 5 (Line 46):
+    Incorrect setTimeout function call.
+    Change setTimeout(showSlides(), 3000)
+    to setTimeout(showSlides, 3000).
+
+    Error 6 (Line 51):
+    Incorrect button ID because JavaScript is case-sensitive.
+    Change "Join" to "join".
+
+    Error 7 (Line 52):
+    The progress value can exceed 100%.
+    Change progress <= 100 to progress < 100.
+
+    Error 8 (Line 54):
+    Missing percentage unit for the progress bar width.
+    Change progress to progress + "%".
+
+    Error 9 (Line 58):
+    Missing dot in the class selector.
+    Change "collapsible" to ".collapsible".
+
+    Error 10 (Line 61):
+    Assignment operator is used instead of comparison.
+    Change = to ===.
+    -->
+
+    <!-- Fixed side navigation -->
+    <nav class="sidebar">
+        <h2>EcoKampus</h2>
+
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main page content -->
+    <main class="main-content">
+
+        <!-- Banner with transparent text overlay -->
+        <section id="home">
+            <div class="banner">
+                <img src="assets/banner.jpeg" 
+                     alt="Students cleaning the beach">
+
+                <div class="banner-text">
+                    <h1>EcoKampus Volunteer Day</h1>
+                    <p>Together for a Greener Campus</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Automatic image slideshow -->
+        <section id="activities">
+            <h2>Volunteer Activities</h2>
+
+            <div class="slideshow-container">
+
+                <div class="slide">
+                    <img src="assets/photo1.jpeg" 
+                         alt="Beach clean-up">
+                    <div class="slide-caption">
+                        Beach Clean-up
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="assets/photo2.jpeg" 
+                         alt="Tree planting">
+                    <div class="slide-caption">
+                        Tree Planting
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="assets/photo3.jpeg" 
+                         alt="Recycling booth">
+                    <div class="slide-caption">
+                        Recycling Booth
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Volunteer registration progress -->
+        <section id="registration">
+            <h2>Volunteer Registration Progress</h2>
+
+            <p>Join us in making our campus greener and cleaner.</p>
+
+            <div class="progress-container"
+                 role="progressbar"
+                 aria-label="Volunteer registration progress"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
+
+                <div class="progress-bar" id="bar"></div>
+
+                <span id="percentage">0%</span>
+            </div>
+
+            <div class="button-container">
+
+                <button type="button" id="join">
+                    Join as Volunteer
+                </button>
+
+                <button type="button" id="reset">
+                    Reset
+                </button>
+
+            </div>
+
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <!-- Independent collapsible FAQ sections -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button"
+                    class="collapsible"
+                    aria-expanded="false"
+                    aria-controls="faq1">
+                Who can join?
+            </button>
+
+            <div class="content" id="faq1">
+                <p>All UMT students are welcome.</p>
+            </div>
+
+            <button type="button"
+                    class="collapsible"
+                    aria-expanded="false"
+                    aria-controls="faq2">
+                What should I bring?
+            </button>
+
+            <div class="content" id="faq2">
+                <p>
+                    Volunteers should bring drinking water,
+                    gloves and comfortable shoes.
+                </p>
+            </div>
+
+            <button type="button"
+                    class="collapsible"
+                    aria-expanded="false"
+                    aria-controls="faq3">
+                How can I register?
+            </button>
+
+            <div class="content" id="faq3">
+                <p>
+                    Click the Join as Volunteer button
+                    in the registration section.
+                </p>
+            </div>
+        </section>
+
+        <!-- Website footer -->
+        <footer>
+            <p>&copy; 2026 EcoKampus Volunteer Day.</p>
+            <p>Universiti Malaysia Terengganu</p>
+        </footer>
+
+    </main>
+</body>
+</html>

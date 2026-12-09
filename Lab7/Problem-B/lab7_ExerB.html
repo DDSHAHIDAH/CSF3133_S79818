@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Fixed side navigation -->
+    <nav class="sidebar">
+        <h2>Kampus<span>Fit</span></h2>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main page content -->
+    <main class="main-content">
+
+        <!-- Banner with transparent text overlay -->
+        <section id="home">
+            <div class="banner">
+
+                <img src="assets/fitness-banner.png"
+                     alt="Students participating in fitness activities">
+
+                <div class="banner-text">
+                    <h1>KampusFit Club</h1>
+                    <p>Train Hard. Stay Healthy. Be Stronger.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About the fitness club -->
+        <section id="about">
+            <h2>About KampusFit</h2>
+
+            <p>
+                KampusFit is a student fitness club that encourages
+                university students to maintain a healthy and active
+                lifestyle through exercise, sports and group activities.
+            </p>
+
+            <p>
+                Our mission is to build a supportive fitness community
+                where students can improve their physical health,
+                develop confidence and achieve their fitness goals.
+            </p>
+
+            <!-- Club activities -->
+            <div class="activity-container">
+
+                <div class="activity-card">
+                    <h3>Strength Training</h3>
+                    <p>
+                        Improve your strength and build muscle
+                        through guided workout sessions.
+                    </p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Cardio Fitness</h3>
+                    <p>
+                        Improve your endurance and cardiovascular
+                        health through active exercises.
+                    </p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Yoga</h3>
+                    <p>
+                        Improve your flexibility, balance
+                        and mental well-being.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Coach profile card -->
+        <section id="coach">
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+
+                <img src="assets/coach.jpeg"
+                     alt="KampusFit fitness coach"
+                     class="profile-image">
+
+                <h2>Coach Adam</h2>
+
+                <p class="profile-title">
+                    Fitness and Wellness Coach
+                </p>
+
+                <p class="profile-description">
+                    Passionate about helping students achieve
+                    their fitness goals through effective training,
+                    healthy habits and positive motivation.
+                </p>
+
+                <!-- Coach social media links -->
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Facebook
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Instagram
+                    </a>
+
+                    <a href="https://www.tiktok.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        TikTok
+                    </a>
+
+                </div>
+
+                <button type="button"
+                        id="contact-button"
+                        class="contact-button">
+                    Contact
+                </button>
+
+                <p id="contact-message" aria-live="polite"></p>
+
+            </div>
+        </section>
+
+        <!-- Membership registration section -->
+        <section id="join">
+            <h2>Join KampusFit Club</h2>
+
+            <p>
+                Complete the registration form below
+                to become a member of KampusFit.
+            </p>
+
+            <!-- Registration form over a background image -->
+            <div class="form-background">
+
+                <div class="form-container">
+
+                    <h2>Membership Registration</h2>
+
+                    <!-- Dynamic form completion progress -->
+                    <div class="progress-container"
+                         role="progressbar"
+                         aria-label="Form completion progress"
+                         aria-valuemin="0"
+                         aria-valuemax="100"
+                         aria-valuenow="0">
+
+                        <div class="progress-bar" id="bar"></div>
+
+                        <span id="percentage">0%</span>
+
+                    </div>
+
+                    <p id="progress-message"
+                       aria-live="polite"></p>
+
+                    <!-- Membership registration form -->
+                    <form id="membership-form">
+
+                        <div class="form-group">
+
+                            <label for="name">Full Name</label>
+
+                            <input type="text"
+                                   id="name"
+                                   name="name"
+                                   placeholder="Enter your full name"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   placeholder="Enter your email address"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="phone">Phone Number</label>
+
+                            <input type="tel"
+                                   id="phone"
+                                   name="phone"
+                                   placeholder="Enter your phone number"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="activity">
+                                Preferred Activity
+                            </label>
+
+                            <select id="activity"
+                                    name="activity"
+                                    required>
+
+                                <option value="">
+                                    Select an activity
+                                </option>
+
+                                <option value="strength">
+                                    Strength Training
+                                </option>
+
+                                <option value="cardio">
+                                    Cardio Fitness
+                                </option>
+
+                                <option value="yoga">
+                                    Yoga
+                                </option>
+
+                                <option value="running">
+                                    Running
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <button type="submit"
+                                class="submit-button">
+                            Submit Registration
+                        </button>
+
+                    </form>
+
+                    <p id="form-message"
+                       aria-live="polite"></p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Website footer -->
+        <footer>
+            <p>&copy; 2026 KampusFit Club.</p>
+            <p>Universiti Malaysia Terengganu</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
